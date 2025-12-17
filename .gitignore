@@ -1,0 +1,8 @@
+# Compiled binaries
+syslogtest
+*.o
+
+# Editor files
+*.swp
+*.tmp
+
